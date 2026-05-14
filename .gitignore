@@ -1,0 +1,29 @@
+# Build artifacts
+.build/
+dist/
+
+# Engine internal directories (read-only, not user code)
+engine-docs/
+examples/
+templates/
+urhox-libs/
+schemas/
+.emmylua/
+lua-tools/
+prompts/
+
+# AI/IDE config
+.claude/
+.agent/
+.cli/
+.tmp/
+
+# Project config (auto-generated)
+.project/
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
